@@ -2,7 +2,7 @@
 
 # Ketan Arora
 
-**Full-Stack & Applied AI Engineer** · B.Tech ECE, **IIIT Kota `'27`** · Ex-SWE Intern @ **Ergosphere Solutions**
+**Full-Stack & Applied AI Engineer** · B.Tech ECE, **IIIT Kota `'27`** 
 
 I build production web interfaces and constraint-first AI systems — isolating deterministic engines, real protocols, and browser performance from fragile LLM wrappers.
 
@@ -41,7 +41,7 @@ I build production web interfaces and constraint-first AI systems — isolating 
 
 ### Experience & Open Source
 
-- **Software Engineering Intern — Ergosphere Solutions Pvt Ltd** *(Feb 2026 – Jun 2026)*
+- **Software Engineering Intern *(Feb 2026 – Jun 2026)*
   Owned end-to-end delivery of an internal real-time video conferencing and customer-research platform for finance compliance workflows (**Next.js 15, React 19, TypeScript, FastAPI, SQLAlchemy, PostgreSQL**). Built PostgreSQL schemas, REST APIs, and WebRTC signalling over WebSockets (media controls, waiting-room routing, in-call chat), and eliminated multi-user reconnect/state-sync bugs by consolidating client state into a single server-backed source of truth.
 - **Open Source Contributor — GirlScript Summer of Code '25 (`Sachiva`)**
   Shipped reviewed frontend PRs for CSS-variable dark mode, phone/pincode validation, and country selection with zero layout regression.
