@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Ketan Arora Verified Engineering Impact and Recognition">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="60%" stop-color="#0F1722"/>
+      <stop offset="100%" stop-color="#102924"/>
+    </linearGradient>
+    <linearGradient id="emeraldBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58F0B0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="dotsDark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#58F0B0" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="14" fill="url(#bgDark)" stroke="#1F2937"/>
+  <rect x="1" y="1" width="1198" height="248" rx="14" fill="url(#dotsDark)"/>
+
+  <!-- Card 1: Verified Engineering Rigor -->
+  <rect x="24" y="24" width="368" height="202" rx="12" fill="#131922" stroke="#233042"/>
+  <rect x="24" y="24" width="368" height="4" rx="2" fill="url(#emeraldBar)"/>
+  <text x="44" y="54" fill="#58F0B0" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">VERIFIED TEST &amp; CI RIGOR</text>
+
+  <text x="44" y="88" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700">100 / 100</text>
+  <text x="152" y="87" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12">Munshi Pytest &amp; Hypothesis</text>
+
+  <text x="44" y="124" fill="#58F0B0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700">57+</text>
+  <text x="152" y="123" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12">RoadWatch Tests · Docker CI</text>
+
+  <text x="44" y="160" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700">45 / 45</text>
+  <text x="152" y="159" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12">PehlaPayCheck Statutory Suite</text>
+
+  <text x="44" y="196" fill="#9B8CFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700">38 / 38</text>
+  <text x="152" y="195" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12">Pala AWS SAM &amp; TS Suite</text>
+
+  <!-- Card 2: Shipped Experience & Scale -->
+  <rect x="416" y="24" width="368" height="202" rx="12" fill="#131922" stroke="#233042"/>
+  <rect x="416" y="24" width="368" height="4" rx="2" fill="#38BDF8"/>
+  <text x="436" y="54" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">SHIPPED EXPERIENCE &amp; SCALE</text>
+
+  <text x="436" y="88" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">SWE Intern '26</text>
+  <text x="436" y="106" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">Next.js 15 · FastAPI · WebSocket rooms</text>
+
+  <text x="436" y="142" fill="#58F0B0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">7× Basket Lift</text>
+  <text x="436" y="160" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">CookIN study (n=108) · 62 MCP tools</text>
+
+  <text x="436" y="196" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">250+ DSA</text>
+  <text x="436" y="214" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">LeetCode 50d Badge · GSSoC '25 · 50 Repos</text>
+
+  <!-- Card 3: National Hackathons & Recognition -->
+  <rect x="808" y="24" width="368" height="202" rx="12" fill="#131922" stroke="#233042"/>
+  <rect x="808" y="24" width="368" height="4" rx="2" fill="#9B8CFF"/>
+  <text x="828" y="54" fill="#9B8CFF" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">HACKATHONS &amp; SELECTIONS</text>
+
+  <circle cx="834" cy="84" r="4" fill="#58F0B0"/>
+  <text x="848" y="88" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">Top 500 Finalist</text>
+  <text x="848" y="105" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">Scaler × Wispr Flow: Voice AI</text>
+
+  <circle cx="834" cy="134" r="4" fill="#38BDF8"/>
+  <text x="848" y="138" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">4th / 200+ Teams (Lead)</text>
+  <text x="848" y="155" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">BITS Pilani Hackathon · Flipkart GRiD</text>
+
+  <circle cx="834" cy="184" r="4" fill="#9B8CFF"/>
+  <text x="848" y="188" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">Adobe R2 Lead · Top 6 · ATF</text>
+  <text x="848" y="205" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">Frontend AI Finalist · IIIT-H Selectee</text>
+</svg>
