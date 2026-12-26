@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="248" viewBox="0 0 1200 248" role="img" aria-label="Ketan Arora - Software and Frontend Engineer">
+  <defs>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#CBD5E1" fill-opacity="0.7" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="247" rx="12" fill="#F8FAFC" stroke="#E2E8F0" />
+  <rect x="640" y="1" width="559" height="246" rx="12" fill="url(#gridLight)" />
+  <rect x="0.5" y="0.5" width="6" height="247" rx="3" fill="#B47E38" />
+
+  <text x="52" y="62" fill="#9A6723" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="2">SOFTWARE &amp; FRONTEND ENGINEER</text>
+  <text x="52" y="114" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Ketan Arora</text>
+  <text x="52" y="152" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">TypeScript  ·  React / Next.js  ·  FastAPI  ·  Deterministic AI Systems</text>
+
+  <line x1="52" y1="180" x2="620" y2="180" stroke="#E2E8F0" stroke-width="1" />
+  <text x="52" y="208" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">B.Tech ECE, IIIT Kota '27   ·   SWE Intern '26   ·   GSSoC '25</text>
+
+  <rect x="760" y="38" width="390" height="170" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="784" y="68" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.4">RECENT BUILDS</text>
+  <line x1="784" y1="80" x2="1126" y2="80" stroke="#F1F5F9" stroke-width="1" />
+
+  <circle cx="790" cy="105" r="4" fill="#B47E38" />
+  <text x="806" y="109" fill="#0F172A" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13">CookIN: Swiggy MCP + OAuth 2.1 PKCE</text>
+
+  <circle cx="790" cy="133" r="4" fill="#0F766E" />
+  <text x="806" y="137" fill="#0F172A" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13">Munshi: Voice Guardrails (100 tests)</text>
+
+  <circle cx="790" cy="161" r="4" fill="#2563EB" />
+  <text x="806" y="165" fill="#0F172A" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13">Pala: 3D Frost Watch &amp; AWS Bedrock</text>
+
+  <circle cx="790" cy="189" r="4" fill="#475569" />
+  <text x="806" y="193" fill="#0F172A" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13">RoadWatch: 3D Twin + 57+ Contract Tests</text>
+</svg>
