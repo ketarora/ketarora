@@ -41,6 +41,13 @@ I'm **Ketan Arora**, a final-year B.Tech (ECE) undergraduate at **IIIT Kota ('27
   <img src="./assets/cards-light.svg" width="100%" alt="Ketan Arora Verified Tests, Experience & Hackathon Recognition" />
 </picture>
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+  <img src="./profile-3d-contrib/profile-green.svg" width="100%" alt="Ketan Arora 3D Isometric Contribution Skyline" />
+</picture>
+
 ---
 
 ## 🛠️ Tech Stack
