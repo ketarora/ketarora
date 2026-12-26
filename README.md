@@ -42,11 +42,27 @@ I'm **Ketan Arora**, a final-year B.Tech (ECE) undergraduate at **IIIT Kota ('27
 </picture>
 
 <br/><br/>
+---
+## 🛠️ Tech Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
-  <img src="./profile-3d-contrib/profile-green.svg" width="100%" alt="Ketan Arora 3D Isometric Contribution Skyline" />
-</picture>
+**Languages & Querying**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,py,js,java,cpp,mysql,php" alt="TypeScript, Python, JavaScript, Java, C++, MySQL, PHP" />
+</p>
+
+**Frontend & 3D WebGL**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,vite,html,css,wordpress" alt="React, Next.js, Tailwind, Three.js, Vite, HTML, CSS, WordPress" />
+</p>
+
+**Backend, Databases, Cloud & Tooling**
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,spring,postgres,sqlite,redis,firebase,docker,aws,vercel,git,linux" alt="FastAPI, Node.js, Express, Spring Boot, PostgreSQL, SQLite, Redis, Firebase, Docker, AWS, Vercel, Git, Linux" />
+</p>
+
+**Protocol & Verification Focus:** Swiggy MCP (`OAuth 2.1 PKCE`) · WebSockets & WebRTC · PostgreSQL `pgvector` RAG · Pytest & Hypothesis Property Testing · Playwright E2E
+
+---
 
 ---
 
@@ -196,28 +212,11 @@ I'm **Ketan Arora**, a final-year B.Tech (ECE) undergraduate at **IIIT Kota ('27
 - 🏁 **4th / 200+ Teams (Lead)** — *BITS Pilani Hackathon*
 - ⚡ **Semi-Finalist** — *Flipkart GRiD 8.0* · **Round 2 Lead** — *Adobe India Hackathon*
 - 🧠 **Top 6 Finalist** (`Frontend AI`) · **ATF Accelerator Camp Selectee** (`IIIT Hyderabad`) · **250+ DSA (LeetCode + GFG)**
-
----
-## 🛠️ Tech Stack
-
-**Languages & Querying**
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,py,js,java,cpp,mysql,php" alt="TypeScript, Python, JavaScript, Java, C++, MySQL, PHP" />
-</p>
-
-**Frontend & 3D WebGL**
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,vite,html,css,wordpress" alt="React, Next.js, Tailwind, Three.js, Vite, HTML, CSS, WordPress" />
-</p>
-
-**Backend, Databases, Cloud & Tooling**
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,spring,postgres,sqlite,redis,firebase,docker,aws,vercel,git,linux" alt="FastAPI, Node.js, Express, Spring Boot, PostgreSQL, SQLite, Redis, Firebase, Docker, AWS, Vercel, Git, Linux" />
-</p>
-
-**Protocol & Verification Focus:** Swiggy MCP (`OAuth 2.1 PKCE`) · WebSockets & WebRTC · PostgreSQL `pgvector` RAG · Pytest & Hypothesis Property Testing · Playwright E2E
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+  <img src="./profile-3d-contrib/profile-green.svg" width="100%" alt="Ketan Arora 3D Isometric Contribution Skyline" />
+</picture>
+<br><\br>
 
 <div align="center">
 
