@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123C35,100:58F0B0&height=230&section=header&text=Ketan%20Arora&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL%20STACK%20%7C%203D%20%26%20DETERMINISTIC%20AI&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Ketan Arora" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123C35,100:58F0B0&height=230&section=header&text=Ketan%20Arora&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL%20STACK%20%7C%203D%20SYSTEMS&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Ketan Arora" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=58F0B0&center=true&vCenter=true&width=820&lines=Final-Year+B.Tech+ECE+%40+IIIT+Kota+('27);Former+Software+Engineering+Intern+(Feb+-+Jun+2026);Wispr+Flow+Top+500+%C2%B7+BITS+Pilani+4th%2F200%2B+%C2%B7+Flipkart+GRiD;Building+React+19%2C+FastAPI%2C+Three.js+%26+Verifiable+Systems" alt="Ketan Arora engineering highlights" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=58F0B0&center=true&vCenter=true&width=860&lines=Final-Year+B.Tech+ECE+%40+IIIT+Kota+('27);Former+Software+Engineering+Intern+(Feb+-+Jun+2026);Wispr+Top+500+%C2%B7+BITS+4th%2F200%2B+%C2%B7+Flipkart+GRiD;React+19+%C2%B7+FastAPI+%C2%B7+Three.js+%C2%B7+Deterministic+AI" alt="Ketan Arora engineering highlights" />
 
 <br/>
 
