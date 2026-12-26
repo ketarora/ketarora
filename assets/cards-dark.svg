@@ -46,7 +46,7 @@
   <text x="436" y="160" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">CookIN study (n=108) · 62 MCP tools</text>
 
   <text x="436" y="196" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">250+ DSA</text>
-  <text x="436" y="214" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">LeetCode 50d Badge · GSSoC '25 · 50 Repos</text>
+  <text x="436" y="214" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">LeetCode + GFG · GSSoC '25 · 50 Repos</text>
 
   <!-- Card 3: National Hackathons & Recognition -->
   <rect x="808" y="24" width="368" height="202" rx="12" fill="#131922" stroke="#233042"/>
@@ -65,3 +65,4 @@
   <text x="848" y="188" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="700">Adobe R2 Lead · Top 6 · ATF</text>
   <text x="848" y="205" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11.5">Frontend AI Finalist · IIIT-H Selectee</text>
 </svg>
+

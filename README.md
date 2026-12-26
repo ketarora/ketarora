@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=for-the-badge&logo=linkedin&logoColor=58F0B0" alt="LinkedIn"/>
 </a>
 <a href="https://leetcode.com/u/ketanaro019/">
-  <img src="https://img.shields.io/badge/LeetCode-250%2B%20Solved-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/DSA%20(LC%20%2B%20GFG)-250%2B%20Solved-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="250+ DSA on LeetCode and GFG"/>
 </a>
 <a href="mailto:ketan.arora019@gmail.com">
   <img src="https://img.shields.io/badge/Email-Reach%20Out-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
@@ -18,10 +18,6 @@
 <a href="https://github.com/ketarora?tab=repositories">
   <img src="https://img.shields.io/badge/Repositories-Explore%20All-161B22?style=for-the-badge&logo=github&logoColor=9B8CFF" alt="Repositories"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ketarora&label=PROFILE+VISITORS&color=58F0B0&style=flat-square" alt="Profile visitors" />
 
 </div>
 
@@ -212,7 +208,7 @@ I'm **Ketan Arora**, a final-year B.Tech (ECE) undergraduate at **IIIT Kota ('27
 - 🥇 **Top 500 Finalist** — *Scaler × Wispr Flow: India Runs on Voice* (`Munshi`)
 - 🏁 **4th / 200+ Teams (Lead)** — *BITS Pilani Hackathon*
 - ⚡ **Semi-Finalist** — *Flipkart GRiD 8.0* · **Round 2 Lead** — *Adobe India Hackathon*
-- 🧠 **Top 6 Finalist** (`Frontend AI`) · **ATF Accelerator Camp Selectee** (`IIIT Hyderabad`) · **250+ DSA Problems Solved**
+- 🧠 **Top 6 Finalist** (`Frontend AI`) · **ATF Accelerator Camp Selectee** (`IIIT Hyderabad`) · **250+ DSA (LeetCode + GFG)**
 
 ---
 
