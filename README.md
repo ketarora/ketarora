@@ -40,9 +40,6 @@ I'm **Ketan Arora**, a final-year B.Tech (ECE) undergraduate at **IIIT Kota ('27
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards-dark.svg">
   <img src="./assets/cards-light.svg" width="100%" alt="Ketan Arora Verified Tests, Experience & Hackathon Recognition" />
 </picture>
-
-<br/><br/>
----
 ## 🛠️ Tech Stack
 
 **Languages & Querying**
