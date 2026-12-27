@@ -2,9 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123C35,100:58F0B0&height=230&section=header&text=Ketan%20Arora&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL%20STACK%20%7C%20AI%20ENGINEERING&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Ketan Arora" />
 
-</div>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=58F0B0&center=true&vCenter=true&width=860&lines=Final-Year+B.Tech+ECE+%40+IIIT+Kota+('27);Former+Software+Engineering+Intern+(Feb+-+Jun+2026);Wispr+Top+500+%C2%B7+BITS+4th%2F200%2B+%C2%B7+Flipkart+GRiD;React+19+%C2%B7+FastAPI+%C2%B7+Three.js+%C2%B7+Deterministic+AI" alt="Ketan Arora engineering highlights" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=58F0B0&center=true&vCenter=true&width=860&lines=Final-Year+B.Tech+ECE+%40+IIIT+Kota+('27);Former+Software+Engineering+Intern+(Feb+-+Jun+2026);Wispr+Top+500+%C2%B7+BITS+4th%2F200%2B+%C2%B7+Flipkart+GRiD;React+19+%C2%B7+FastAPI+%C2%B7+MCP+%C2%B7+Deterministic+AI+Systems" alt="Ketan Arora engineering highlights" />
 
 <br/>
 
@@ -32,8 +30,7 @@ I'm **Ketan Arora**, a final-year B.Tech (ECE) undergraduate at **IIIT Kota ('27
 - 💼 **Internship Track:** Owned end-to-end delivery of an internal WebSocket video conferencing & research platform (`Feb – Jun 2026`).
 - ⚗️ **Verifiable Systems:** Isolate financial calculations, payment limits, and safety guardrails inside tested Python & SQLite cores instead of unverified prompts.
 - 🌐 **Open Source & Research:** GSSoC '25 contributor (`Sachiva`) · Co-authoring a research manuscript on NB-IoT Q-learning random-access scheduling.
-- 🎯 **2027 Availability:** Actively interviewing for **Software Engineering & Frontend roles** (full-time and 6-month internships).
-
+- 🎯 **2027 Availability:** Actively interviewing for **Software Engineering, Full-Stack & Applied AI roles** (full-time and 6-month internships).
 ---
 
 ## 📊 Verified Impact & Recognition
@@ -212,13 +209,17 @@ I'm **Ketan Arora**, a final-year B.Tech (ECE) undergraduate at **IIIT Kota ('27
 - 🏁 **4th / 200+ Teams (Lead)** — *BITS Pilani Hackathon*
 - ⚡ **Semi-Finalist** — *Flipkart GRiD 8.0* · **Round 2 Lead** — *Adobe India Hackathon*
 - 🧠 **Top 6 Finalist** (`Frontend AI`) · **ATF Accelerator Camp Selectee** (`IIIT Hyderabad`) · **250+ DSA (LeetCode + GFG)**
+
+<br/>
+
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
   <img src="./profile-3d-contrib/profile-green.svg" width="100%" alt="Ketan Arora 3D Isometric Contribution Skyline" />
 </picture>
-<br><\br>
 
-<div align="center">
+<br/><br/>
 
 <sub>Render free-tier backends (<code>CookIN</code>, <code>Pala</code>, <code>RoadWatch</code>, <code>Grihani</code>) spin down when idle and take ~15–20s to wake on first load.</sub>
 
