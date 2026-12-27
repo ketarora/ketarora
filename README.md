@@ -12,6 +12,9 @@
 <a href="https://leetcode.com/u/ketanaro019/">
   <img src="https://img.shields.io/badge/DSA%20(LC%20%2B%20GFG)-250%2B%20Solved-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="250+ DSA on LeetCode and GFG"/>
 </a>
+<a href="https://www.codechef.com/users/blest_deed_71">
+  <img src="https://img.shields.io/badge/CodeChef-blest__deed__71-161B22?style=for-the-badge&logo=codechef&logoColor=D97706" alt="CodeChef profile"/>
+</a>
 <a href="mailto:ketan.arora019@gmail.com">
   <img src="https://img.shields.io/badge/Email-Reach%20Out-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
 </a>
@@ -208,7 +211,7 @@ I'm **Ketan Arora**, a final-year B.Tech (ECE) undergraduate at **IIIT Kota ('27
 - 🥇 **Top 500 Finalist** — *Scaler × Wispr Flow: India Runs on Voice* (`Munshi`)
 - 🏁 **4th / 200+ Teams (Lead)** — *BITS Pilani Hackathon*
 - ⚡ **Semi-Finalist** — *Flipkart GRiD 8.0* · **Round 2 Lead** — *Adobe India Hackathon*
-- 🧠 **Top 6 Finalist** (`Frontend AI`) · **ATF Accelerator Camp Selectee** (`IIIT Hyderabad`) · **250+ DSA (LeetCode + GFG)**
+- 🧠 **Top 6 Finalist** (`Frontend AI`) · **ATF Accelerator Camp Selectee** (`IIIT Hyderabad`) · **250+ DSA** ([LeetCode](https://leetcode.com/u/ketanaro019/), GFG & [CodeChef](https://www.codechef.com/users/blest_deed_71))
 
 <br/>
 
